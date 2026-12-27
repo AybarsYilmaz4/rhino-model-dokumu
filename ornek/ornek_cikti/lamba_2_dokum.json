@@ -1,0 +1,477 @@
+{
+ "model": "lamba_2",
+ "birim": "mm",
+ "nesne": 12,
+ "parcalar": [
+  {
+   "ad": "Ampul",
+   "katman": "Ampul",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    34.0,
+    34.0,
+    45.0
+   ],
+   "konum": [
+    263.0,
+    -17.0,
+    251.0
+   ],
+   "kati": true,
+   "alan_cm2": 40.84,
+   "hacim_cm3": 21.885,
+   "adet": 1
+  },
+  {
+   "ad": "Başlık",
+   "katman": "Başlık",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    104.0,
+    104.0,
+    62.0
+   ],
+   "konum": [
+    228.0,
+    -52.0,
+    240.0
+   ],
+   "kati": true,
+   "alan_cm2": 349.64,
+   "hacim_cm3": 46.638,
+   "adet": 1
+  },
+  {
+   "ad": "Bilezik",
+   "katman": "Bilezik",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    32.0,
+    32.0,
+    10.0
+   ],
+   "konum": [
+    -16.0,
+    -16.0,
+    252.0
+   ],
+   "kati": true,
+   "alan_cm2": 26.43,
+   "hacim_cm3": 4.683,
+   "adet": 1
+  },
+  {
+   "ad": "Cıvata",
+   "katman": "Cıvata",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    10.0,
+    10.0,
+    21.0
+   ],
+   "konum": [
+    275.0,
+    -5.0,
+    296.0
+   ],
+   "kati": true,
+   "alan_cm2": 5.91,
+   "hacim_cm3": 0.745,
+   "adet": 1
+  },
+  {
+   "ad": "Direk",
+   "katman": "Direk",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    20.0,
+    20.0,
+    296.0
+   ],
+   "konum": [
+    -10.0,
+    -10.0,
+    4.0
+   ],
+   "kati": true,
+   "alan_cm2": 345.81,
+   "hacim_cm3": 25.805,
+   "adet": 1
+  },
+  {
+   "ad": "Kol",
+   "katman": "Kol",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    250.0,
+    20.0,
+    8.0
+   ],
+   "konum": [
+    40.0,
+    -10.0,
+    302.0
+   ],
+   "kati": true,
+   "alan_cm2": 142.04,
+   "hacim_cm3": 38.799,
+   "adet": 1
+  },
+  {
+   "ad": "Kol tutucu",
+   "katman": "Kol tutucu",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    78.0,
+    32.0,
+    40.0
+   ],
+   "konum": [
+    -16.0,
+    -16.0,
+    262.0
+   ],
+   "kati": true,
+   "alan_cm2": 111.68,
+   "hacim_cm3": 29.561,
+   "adet": 1
+  },
+  {
+   "ad": "Pim",
+   "katman": "Pim",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    12.0,
+    12.0,
+    25.0
+   ],
+   "konum": [
+    44.0,
+    -6.0,
+    288.0
+   ],
+   "kati": true,
+   "alan_cm2": 7.54,
+   "hacim_cm3": 0.961,
+   "adet": 1
+  },
+  {
+   "ad": "Segman",
+   "katman": "Segman",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    11.0,
+    11.0,
+    1.3
+   ],
+   "konum": [
+    44.5,
+    -5.5,
+    292.5
+   ],
+   "kati": true,
+   "alan_cm2": 2.03,
+   "hacim_cm3": 0.087,
+   "adet": 1
+  },
+  {
+   "ad": "Somun",
+   "katman": "Somun",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    14.0,
+    14.0,
+    5.0
+   ],
+   "konum": [
+    273.0,
+    -7.0,
+    310.0
+   ],
+   "kati": true,
+   "alan_cm2": 5.65,
+   "hacim_cm3": 0.628,
+   "adet": 1
+  },
+  {
+   "ad": "Taban",
+   "katman": "Taban",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    160.0,
+    160.0,
+    10.0
+   ],
+   "konum": [
+    -80.0,
+    -80.0,
+    0.0
+   ],
+   "kati": true,
+   "alan_cm2": 451.75,
+   "hacim_cm3": 198.577,
+   "adet": 1
+  },
+  {
+   "ad": "Tespit vidası",
+   "katman": "Tespit vidası",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    8.0,
+    4.0,
+    4.0
+   ],
+   "konum": [
+    -18.0,
+    -2.0,
+    255.0
+   ],
+   "kati": true,
+   "alan_cm2": 1.26,
+   "hacim_cm3": 0.101,
+   "adet": 1
+  }
+ ],
+ "nesneler": [
+  {
+   "ad": "Ampul",
+   "katman": "Ampul",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    34.0,
+    34.0,
+    45.0
+   ],
+   "konum": [
+    263.0,
+    -17.0,
+    251.0
+   ],
+   "kati": true,
+   "alan_cm2": 40.84,
+   "hacim_cm3": 21.885
+  },
+  {
+   "ad": "Somun",
+   "katman": "Somun",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    14.0,
+    14.0,
+    5.0
+   ],
+   "konum": [
+    273.0,
+    -7.0,
+    310.0
+   ],
+   "kati": true,
+   "alan_cm2": 5.65,
+   "hacim_cm3": 0.628
+  },
+  {
+   "ad": "Cıvata",
+   "katman": "Cıvata",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    10.0,
+    10.0,
+    21.0
+   ],
+   "konum": [
+    275.0,
+    -5.0,
+    296.0
+   ],
+   "kati": true,
+   "alan_cm2": 5.91,
+   "hacim_cm3": 0.745
+  },
+  {
+   "ad": "Başlık",
+   "katman": "Başlık",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    104.0,
+    104.0,
+    62.0
+   ],
+   "konum": [
+    228.0,
+    -52.0,
+    240.0
+   ],
+   "kati": true,
+   "alan_cm2": 349.64,
+   "hacim_cm3": 46.638
+  },
+  {
+   "ad": "Kol",
+   "katman": "Kol",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    250.0,
+    20.0,
+    8.0
+   ],
+   "konum": [
+    40.0,
+    -10.0,
+    302.0
+   ],
+   "kati": true,
+   "alan_cm2": 142.04,
+   "hacim_cm3": 38.799
+  },
+  {
+   "ad": "Segman",
+   "katman": "Segman",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    11.0,
+    11.0,
+    1.3
+   ],
+   "konum": [
+    44.5,
+    -5.5,
+    292.5
+   ],
+   "kati": true,
+   "alan_cm2": 2.03,
+   "hacim_cm3": 0.087
+  },
+  {
+   "ad": "Pim",
+   "katman": "Pim",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    12.0,
+    12.0,
+    25.0
+   ],
+   "konum": [
+    44.0,
+    -6.0,
+    288.0
+   ],
+   "kati": true,
+   "alan_cm2": 7.54,
+   "hacim_cm3": 0.961
+  },
+  {
+   "ad": "Kol tutucu",
+   "katman": "Kol tutucu",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    78.0,
+    32.0,
+    40.0
+   ],
+   "konum": [
+    -16.0,
+    -16.0,
+    262.0
+   ],
+   "kati": true,
+   "alan_cm2": 111.68,
+   "hacim_cm3": 29.561
+  },
+  {
+   "ad": "Tespit vidası",
+   "katman": "Tespit vidası",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    8.0,
+    4.0,
+    4.0
+   ],
+   "konum": [
+    -18.0,
+    -2.0,
+    255.0
+   ],
+   "kati": true,
+   "alan_cm2": 1.26,
+   "hacim_cm3": 0.101
+  },
+  {
+   "ad": "Bilezik",
+   "katman": "Bilezik",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    32.0,
+    32.0,
+    10.0
+   ],
+   "konum": [
+    -16.0,
+    -16.0,
+    252.0
+   ],
+   "kati": true,
+   "alan_cm2": 26.43,
+   "hacim_cm3": 4.683
+  },
+  {
+   "ad": "Direk",
+   "katman": "Direk",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    20.0,
+    20.0,
+    296.0
+   ],
+   "konum": [
+    -10.0,
+    -10.0,
+    4.0
+   ],
+   "kati": true,
+   "alan_cm2": 345.81,
+   "hacim_cm3": 25.805
+  },
+  {
+   "ad": "Taban",
+   "katman": "Taban",
+   "blok": null,
+   "tur": "Brep",
+   "boyut": [
+    160.0,
+    160.0,
+    10.0
+   ],
+   "konum": [
+    -80.0,
+    -80.0,
+    0.0
+   ],
+   "kati": true,
+   "alan_cm2": 451.75,
+   "hacim_cm3": 198.577
+  }
+ ]
+}

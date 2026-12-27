@@ -1,0 +1,10 @@
+# Aracın yazdığı raporlar
+*_dokum/
+
+# Rhino yedekleri
+*.3dmbak
+*.rhl
+
+# Python
+__pycache__/
+*.pyc
